@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Souvenir 3D d’Animal – Figurines personnalisées</title>
+  <meta name="description" content="Transformez les photos de votre compagnon en une figurine 3D unique. Commande simple, livraison rapide." />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MNM3HTKN');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1102943295239241');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1102943295239241&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel -->
+
+  <style>
+    :root {
+      --brand:#4A90E2; --brand-dark:#2f6db3;
+      --ink:#111827; --muted:#6b7280; --bg:#F9F5EC;
+      --card:#fff; --accent:#D4AF37;
+      --radius:16px; --shadow:0 10px 25px rgba(0,0,0,.08);
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;line-height:1.5}
+    a{color:var(--brand);text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .btn{display:inline-block;padding:14px 22px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;box-shadow:var(--shadow);border:0;cursor:pointer}
+    .btn:hover{background:var(--brand-dark)}
+    .btn-outline{background:#fff;border:2px solid var(--brand);color:var(--brand)}
+    header{position:sticky;top:0;z-index:50;background:rgba(249,245,236,.9);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid #eee}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{font-weight:800;letter-spacing:.2px;cursor:pointer}
+    .brand .dot{color:var(--accent)}
+    section{padding:56px 0}
+    h1{font-size:44px;line-height:1.1;margin:10px 0 12px}
+    h2{font-size:32px;margin:0 0 24px}
+    .eyebrow{font-size:14px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.12em}
+    .muted{color:var(--muted)}
+    .hero{padding:56px 0}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+    .hero-card{position:relative;background:var(--card);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+    .figurine-thumb{position:absolute;right:12px;bottom:12px;width:38%;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,.15);border:4px solid #fff}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .price-card{background:var(--card);border-radius:20px;padding:26px;box-shadow:var(--shadow);border:1px solid #eee}
+    .badge{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:6px 10px;border-radius:999px;font-size:12px;margin-bottom:12px}
+    .price{font-size:40px;font-weight:800;margin:8px 0}
+    .features{list-style:none;padding:0;margin:14px 0}
+    .features li{margin:8px 0}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .gallery img{border-radius:12px;box-shadow:var(--shadow)}
+    .card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);border:1px solid #eee}
+    .page{display:none}
+    .page.active{display:block}
+    input,select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;font-size:16px;box-sizing:border-box}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .stack{display:grid;gap:12px}
+    .center{text-align:center}
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .pricing,.gallery,.row{grid-template-columns:1fr}
+      h1{font-size:34px}
+    }
+    .success{color:#0a7d29}
+    .error{color:#b30021}
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MNM3HTKN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+    <div class="container nav">
+      <div class="brand" data-link="home">Souvenir3D<span class="dot">•</span>Pets</div>
+      <nav>
+        <a href="#" data-link="home">Accueil</a>
+        <a href="#" data-link="offres">Offres</a>
+        <a href="#" data-link="contact">Nous contacter</a>
+        <a class="btn" href="#" data-link="offres">Commander</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE : ACCUEIL -->
+  <main id="home" class="page active">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Figurines personnalisées</div>
+          <h1>Offrez à votre compagnon une <span style="color:var(--brand)">seconde vie</span> en 3D</h1>
+          <p class="lead">À partir de vos photos, nous créons une figurine unique et fidèle de votre animal. Fabriqué avec soin, livré chez vous.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#" data-link="offres">Commander</a>
+            <a class="btn btn-outline" href="#comment">Voir comment ça marche</a>
+          </div>
+          <p class="muted" style="margin-top:10px">Délais moyens : 2–3 semaines • Satisfaction garantie</p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <!-- Photo maître + chien -->
+          <img src="https://images.unsplash.com/photo-1525253013412-55c1a69a5738?q=80&w=1280&auto=format&fit=crop" alt="Maître et son chien" />
+          <!-- Mini photo figurine -->
+          <img class="figurine-thumb" src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?q=80&w=800&auto=format&fit=crop" alt="Figurine 3D de chien" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Nos créations</h2>
+        <p class="muted">Exemples (images Unsplash) :</p>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1200&auto=format&fit=crop" alt="Chien assis">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1200&auto=format&fit=crop" alt="Chien portrait">
+          <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?q=80&w=1200&auto=format&fit=crop" alt="Chat">
+        </div>
+      </div>
+    </section>
+
+    <section id="comment">
+      <div class="container">
+        <h2>Comment ça marche</h2>
+        <div class="gallery" style="grid-template-columns:repeat(3,1fr)">
+          <div class="card"><b>📷 Envoyez 3–5 photos</b><div class="muted">Face, profils, arrière si possible. Un guide photo est fourni.</div></div>
+          <div class="card"><b>🧠 IA + artistes 3D</b><div class="muted">Nous reconstruisons un modèle fidèle, retouché à la main.</div></div>
+          <div class="card"><b>📦 Impression & livraison</b><div class="muted">Résine haute résolution, emballage soigné, expédition suivie.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE : OFFRES -->
+  <main id="offres" class="page">
+    <section>
+      <div class="container">
+        <h2 class="center">Choisissez votre offre</h2>
+        <div class="pricing">
+          <div class="price-card">
+            <span class="badge">Essentielle</span>
+            <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?q=80&w=1200&auto=format&fit=crop" alt="Essentielle" style="border-radius:12px;margin-bottom:12px;">
+            <div class="price">149€</div>
+            <ul class="features"><li>Figurine 10 cm (résine)</li><li>Modèle stylisé fidèle</li><li>Guide photo</li></ul>
+            <button class="btn" data-link="paiement" data-offer="Essentielle" data-price="149">Choisir</button>
+          </div>
+          <div class="price-card" style="border:2px solid var(--brand)">
+            <span class="badge">Standard</span>
+            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1200&auto=format&fit=crop" alt="Standard" style="border-radius:12px;margin-bottom:12px;">
+            <div class="price">199€</div>
+            <ul class="features"><li>Figurine 15 cm (résine)</li><li>Peinture basique</li><li>Socle avec nom</li></ul>
+            <button class="btn" data-link="paiement" data-offer="Standard" data-price="199">Choisir</button>
+          </div>
+          <div class="price-card">
+            <span class="badge">Premium</span>
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?q=80&w=1200&auto=format&fit=crop" alt="Premium" style="border-radius:12px;margin-bottom:12px;">
+            <div class="price">249€</div>
+            <ul class="features"><li>Figurine 20 cm (résine)</li><li>Peinture détaillée</li><li>Packaging cadeau luxe</li></ul>
+            <button class="btn" data-link="paiement" data-offer="Premium" data-price="249">Choisir</button>
+          </div>
+        </div>
+        <p class="center" style="margin-top:18px"><a href="#" data-link="home">← Retour à l’accueil</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE : PAIEMENT (démo) -->
+  <main id="paiement" class="page">
+    <section>
+      <div class="container" style="max-width:720px">
+        <h2>Paiement</h2>
+        <div class="card stack">
+          <div><b>Offre :</b> <span id="pay-offer">—</span></div>
+          <div><b>Prix :</b> <span id="pay-price">—</span> € TTC</div>
+          <label>Nom et prénom <input type="text" id="pay-name" placeholder="Jean Dupont" required></label>
+          <label>Email <input type="email" id="pay-email" placeholder="jean@email.com" required></label>
+          <div class="hero-cta">
+            <button class="btn" id="btn-pay">Payer</button>
+            <a class="btn btn-outline" href="#" data-link="offres">Changer d’offre</a>
+          </div>
+          <div class="muted">⚠️ Démo : aucun paiement réel n’est effectué ici.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE : MERCI -->
+  <main id="merci" class="page">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Merci ❤️</h1>
+          <p class="lead">Notre produit est victime de son succès. Laissez-nous votre email et nous vous recontacterons dès que nous pouvons vous livrer.</p>
+          <form class="card stack" id="waitlist-form" style="max-width:520px">
+            <label>Votre email <input type="email" id="wait-email" placeholder="vous@email.com" required></label>
+            <button class="btn" type="submit">M’inscrire sur la liste d’attente</button>
+            <div class="muted" id="waitlist-msg"></div>
+          </form>
+          <div class="hero-cta" style="margin-top:16px"><a class="btn btn-outline" href="#" data-link="home">Retour à l’accueil</a></div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1525253013412-55c1a69a5738?q=80&w=1280&auto=format&fit=crop" alt="Merci illustration">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE : NOUS CONTACTER -->
+  <main id="contact" class="page">
+    <section>
+      <div class="container" style="max-width:780px">
+        <h2>Nous contacter</h2>
+        <form class="card stack" id="contact-form">
+          <div class="row">
+            <label>Email <input type="email" name="email" required></label>
+            <label>Objet <input type="text" name="subject" placeholder="Question à propos d’une commande" required></label>
+          </div>
+          <label>Votre message <textarea name="message" rows="6" placeholder="Écrivez votre question ici…" required></textarea></label>
+          <div class="hero-cta">
+            <button class="btn" type="submit">Envoyer</button>
+            <a class="btn btn-outline" href="#" data-link="home">Retour</a>
+          </div>
+          <div class="muted" id="contact-msg"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div>© <span id="year"></span> Souvenir3D Pets</div>
+      <nav>
+        <a href="#" data-link="home">Mentions légales</a>
+        <a href="#" data-link="home">Politique de confidentialité</a>
+        <a href="#" data-link="home">CGV</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // ====== CONFIG ======
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/mandzgre";
+
+    // ====== BASE ======
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const pages = ["home","offres","paiement","merci","contact"];
+    let selectedOffer = null, selectedPrice = null;
+
+    function show(page){
+      pages.forEach(id=>{
+        const el = document.getElementById(id);
+        if(!el) return;
+        el.classList.toggle("active", id===page);
+      });
+      window.scrollTo({top:0, behavior:"instant"});
+      // Page view SPA → dataLayer + Pixel
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({event:'page_view_spa', page: page});
+      if (window.fbq) fbq('track', 'PageView');
+    }
+
+    // Nav / router
+    document.addEventListener("click", (e)=>{
+      const link = e.target.closest("[data-link]");
+      if(link){
+        e.preventDefault();
+        const page = link.getAttribute("data-link");
+        if(link.hasAttribute("data-offer")){
+          selectedOffer = link.getAttribute("data-offer");
+          selectedPrice = link.getAttribute("data-price");
+          document.getElementById("pay-offer").textContent = selectedOffer;
+          document.getElementById("pay-price").textContent = selectedPrice;
+        }
+        show(page);
+      }
+    });
+
+    // ====== TRACKING (dataLayer + Meta Pixel) ======
+    // Vue d'accueil initiale
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({event:'view_item_list', item_list_name:'home'});
+    if (window.fbq) fbq('track', 'ViewContent', {content_name:'home'});
+
+    // Ouverture de la page Offres
+    document.addEventListener('click', (e)=>{
+      const link = e.target.closest('[data-link="offres"]');
+      if(link){
+        window.dataLayer.push({event:'view_item_list', item_list_name:'offers'});
+        if (window.fbq) fbq('track', 'ViewContent', {content_name:'offers'});
+      }
+    });
+
+    // Sélection d'une offre
+    document.addEventListener('click', (e)=>{
+      const btn = e.target.closest('[data-offer][data-price]');
+      if(btn){
+        const offer = btn.getAttribute('data-offer');
+        const price = parseFloat(btn.getAttribute('data-price')||'0');
+        window.dataLayer.push({
+          event:'select_item',
+          item_list_name:'offers',
+          items:[{item_name:offer, price:price, currency:'EUR'}]
+        });
+        if (window.fbq) fbq('track', 'AddToCart', {content_name:offer, value:price, currency:'EUR'});
+        // Début de checkout quand la page paiement s'affiche
+        setTimeout(()=>{
+          window.dataLayer.push({event:'begin_checkout', value:price, currency:'EUR', items:[{item_name:offer, price:price}]});
+          if (window.fbq) fbq('track', 'InitiateCheckout', {value:price, currency:'EUR'});
+        }, 200);
+      }
+    });
+
+    // Clic "Payer" → Merci (conversion démo)
+    document.getElementById("btn-pay").addEventListener("click", (e)=>{
+      e.preventDefault();
+      const offer = document.getElementById('pay-offer')?.textContent || '';
+      const price = parseFloat(document.getElementById('pay-price')?.textContent || '0');
+      window.dataLayer.push({event:'purchase', transaction_id:'demo_'+Date.now(), value:price, currency:'EUR', items:[{item_name:offer, price:price}]});
+      if (window.fbq) fbq('track', 'Purchase', {value:price, currency:'EUR'});
+      show("merci");
+    });
+
+    // Liste d'attente → Formspree + Lead
+    document.getElementById("waitlist-form").addEventListener("submit", async (e)=>{
+      e.preventDefault();
+      const email = document.getElementById("wait-email").value.trim();
+      const msgEl = document.getElementById("waitlist-msg");
+      msgEl.textContent = "";
+      try{
+        const res = await fetch(FORMSPREE_ENDPOINT,{
+          method:"POST", headers:{"Content-Type":"application/json"},
+          body:JSON.stringify({type:"waitlist", email})
+        });
+        if(!res.ok) throw new Error("Échec de l’envoi ("+res.status+")");
+        window.dataLayer.push({event:'generate_lead', method:'waitlist'});
+        if (window.fbq) fbq('track', 'Lead', {content_name:'waitlist'});
+        msgEl.textContent = "Merci ! Nous vous recontacterons dès que possible.";
+        msgEl.className = "muted success";
+        e.target.reset();
+      }catch(err){
+        msgEl.textContent = "Erreur d’envoi : " + err.message;
+        msgEl.className = "muted error";
+      }
+    });
+
+    // Nous contacter → Formspree + Contact
+    document.getElementById("contact-form").addEventListener("submit", async (e)=>{
+      e.preventDefault();
+      const form = e.target;
+      const payload = {
+        type:"contact",
+        email: form.email.value.trim(),
+        subject: form.subject.value.trim(),
+        message: form.message.value.trim()
+      };
+      const msgEl = document.getElementById("contact-msg");
+      msgEl.textContent = "";
+      try{
+        const res = await fetch(FORMSPREE_ENDPOINT,{
+          method:"POST", headers:{"Content-Type":"application/json"},
+          body:JSON.stringify(payload)
+        });
+        if(!res.ok) throw new Error("Échec de l’envoi ("+res.status+")");
+        window.dataLayer.push({event:'contact', method:'contact_form'});
+        if (window.fbq) fbq('track', 'Contact', {content_name:'contact_form'});
+        msgEl.textContent = "Message envoyé. Nous revenons vers vous rapidement.";
+        msgEl.className = "muted success";
+        form.reset();
+      }catch(err){
+        msgEl.textContent = "Erreur d’envoi : " + err.message;
+        msgEl.className = "muted error";
+      }
+    });
+  </script>
+</body>
+</html>
